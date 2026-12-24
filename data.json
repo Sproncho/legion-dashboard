@@ -1,1 +1,105 @@
-{"ideas":[{"description":"Идея Dan, одобрена Леонидом для плейлиста 30 декабря. Песни проверены по отдельности, а не скопированы из готового плейлиста.","status":"planned","title":"Список рок-каверов новогодних песен"},{"description":"Порвалась струна, упал ремень, отказ усилителя/педалей — сценические форс-мажоры и как из них выходят.","status":"new","title":"Как выкручиваются, если что-то идёт не так на сцене"},{"description":"Legion Red #E30613, Stage Black #0A0A0B, Spotlight White, Graphite. Заголовки Unbounded ExtraBold капсом, подписи Manrope Bold. Пропорция кадра чёрный 60% / красный 25% / белый 15%, один красный акцент, без градиентов, неона и эмодзи внутри баннера.","status":"new","title":"Правила бренда Legion.RockClub"}],"posts":[{"caption":"Пост по утверждённому контент-плану «Легиона» до конца декабря.","platform":"Instagram и Facebook","scheduledAt":"2026-12-25T20:00","status":"planned","title":"Что такое Легион"},{"caption":"27 декабря днём. Голосование о следующей теме: 80-е, 2000-е, акустика или тяжёлая классика.","platform":"Stories","scheduledAt":null,"status":"planned","title":"Stories-голосование о следующей теме"},{"caption":"Образовательный Reel по контент-плану «Легиона».","platform":"Reel","scheduledAt":"2026-12-28T20:00","status":"planned","title":"Почему вокалист снимает один наушник на сцене"},{"caption":"Пять рок-каверов новогодних песен, проверенных по отдельности: Twisted Sister, Lemmy/Gibbons/Grohl, Joan Jett, Alice Cooper и Trans-Siberian Orchestra, плюс вопрос подписчикам про шестой трек.","platform":"Instagram / Facebook","scheduledAt":"2026-12-30T20:00","status":"in_progress","title":"Рок-плейлист к Новому году"},{"caption":"Stories с новогодним поздравлением и фото клуба.","platform":"Stories","scheduledAt":"2026-12-31T18:00","status":"planned","title":"Новогоднее поздравление с фото клуба"}],"stats":[{"metric":"Подписчики Instagram @legion.rockclub","note":"Период сводки 23 ноября – 22 декабря 2026","recordedOn":"2026-12-24","value":38},{"metric":"Views за 30 дней (Instagram + Facebook)","note":"Reels 1 170 · Posts 1 501 · Stories 128","recordedOn":"2026-12-24","value":2801},{"metric":"Views Reels за 30 дней","recordedOn":"2026-12-24","value":1170},{"metric":"Views Posts за 30 дней","recordedOn":"2026-12-24","value":1501},{"metric":"Views Stories за 30 дней","recordedOn":"2026-12-24","value":128},{"link":"https://www.instagram.com/reel/Dgvf_t4gtyp/","metric":"Views: Reel 9 дек. «Бас не всегда слышно отдельно»","note":"Лучший пост месяца","recordedOn":"2026-12-24","value":447},{"link":"https://www.instagram.com/reel/DhFpKAVzvCc/","metric":"Views: Reel 18 дек. «90-е вернулись. И сразу с гитарами»","recordedOn":"2026-12-24","value":267},{"link":"https://www.instagram.com/p/DgakqXNMAGf/","metric":"Views: пост 1 дек. «РОК 90-х В АШКЕЛОНЕ!»","recordedOn":"2026-12-24","value":224}],"updatedAt":"2026-12-24"}
+{
+ "ideas": [
+  {
+   "description": "Идея Dan, одобрена Леонидом для плейлиста 30 декабря. Песни проверены по отдельности, а не скопированы из готового плейлиста.",
+   "status": "planned",
+   "title": "Список рок-каверов новогодних песен"
+  },
+  {
+   "description": "Порвалась струна, упал ремень, отказ усилителя/педалей — сценические форс-мажоры и как из них выходят.",
+   "status": "new",
+   "title": "Как выкручиваются, если что-то идёт не так на сцене"
+  },
+  {
+   "description": "Legion Red #E30613, Stage Black #0A0A0B, Spotlight White, Graphite. Заголовки Unbounded ExtraBold капсом, подписи Manrope Bold. Пропорция кадра чёрный 60% / красный 25% / белый 15%, один красный акцент, без градиентов, неона и эмодзи внутри баннера.",
+   "status": "new",
+   "title": "Правила бренда Legion.RockClub"
+  }
+ ],
+ "posts": [
+  {
+   "caption": "Одобрено Леонидом для 25 декабря 20:00. Черновик и обложка Mori по брендбуку.",
+   "platform": "Instagram и Facebook",
+   "scheduledAt": "2026-12-25T20:00",
+   "status": "ready",
+   "title": "Что такое Легион"
+  },
+  {
+   "caption": "27 декабря днём. Голосование о следующей теме: 80-е, 2000-е, акустика или тяжёлая классика.",
+   "platform": "Stories",
+   "scheduledAt": null,
+   "status": "planned",
+   "title": "Stories-голосование о следующей теме"
+  },
+  {
+   "caption": "Образовательный Reel по контент-плану «Легиона».",
+   "platform": "Reel",
+   "scheduledAt": "2026-12-28T20:00",
+   "status": "planned",
+   "title": "Почему вокалист снимает один наушник на сцене"
+  },
+  {
+   "caption": "Пять рок-каверов новогодних песен, проверенных по отдельности: Twisted Sister, Lemmy/Gibbons/Grohl, Joan Jett, Alice Cooper и Trans-Siberian Orchestra, плюс вопрос подписчикам про шестой трек.",
+   "platform": "Instagram / Facebook",
+   "scheduledAt": "2026-12-30T20:00",
+   "status": "in_progress",
+   "title": "Рок-плейлист к Новому году"
+  },
+  {
+   "caption": "Stories с новогодним поздравлением и фото клуба.",
+   "platform": "Stories",
+   "scheduledAt": "2026-12-31T18:00",
+   "status": "planned",
+   "title": "Новогоднее поздравление с фото клуба"
+  }
+ ],
+ "stats": [
+  {
+   "metric": "Подписчики Instagram @legion.rockclub",
+   "note": "Период сводки 23 ноября – 22 декабря 2026",
+   "recordedOn": "2026-12-24",
+   "value": 38
+  },
+  {
+   "metric": "Views за 30 дней (Instagram + Facebook)",
+   "note": "Reels 1 170 · Posts 1 501 · Stories 128",
+   "recordedOn": "2026-12-24",
+   "value": 2801
+  },
+  {
+   "metric": "Views Reels за 30 дней",
+   "recordedOn": "2026-12-24",
+   "value": 1170
+  },
+  {
+   "metric": "Views Posts за 30 дней",
+   "recordedOn": "2026-12-24",
+   "value": 1501
+  },
+  {
+   "metric": "Views Stories за 30 дней",
+   "recordedOn": "2026-12-24",
+   "value": 128
+  },
+  {
+   "link": "https://www.instagram.com/reel/Dgvf_t4gtyp/",
+   "metric": "Views: Reel 9 дек. «Бас не всегда слышно отдельно»",
+   "note": "Лучший пост месяца",
+   "recordedOn": "2026-12-24",
+   "value": 447
+  },
+  {
+   "link": "https://www.instagram.com/reel/DhFpKAVzvCc/",
+   "metric": "Views: Reel 18 дек. «90-е вернулись. И сразу с гитарами»",
+   "recordedOn": "2026-12-24",
+   "value": 267
+  },
+  {
+   "link": "https://www.instagram.com/p/DgakqXNMAGf/",
+   "metric": "Views: пост 1 дек. «РОК 90-х В АШКЕЛОНЕ!»",
+   "recordedOn": "2026-12-24",
+   "value": 224
+  }
+ ],
+ "updatedAt": "2026-12-24"
+}
