@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legion.RockClub — брендбук</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E30613;--black:#0A0A0B;--white:#FFFFFF;--graphite:#232326}
+*{box-sizing:border-box;margin:0}
+body{background:var(--black);color:var(--white);font-family:Manrope,system-ui,sans-serif;padding:24px 16px 48px;max-width:960px;margin:0 auto;line-height:1.6}
+.banner{background:var(--red);transform:rotate(-1.4deg);box-shadow:6px 6px 0 var(--white);padding:18px 22px;margin:12px 0 28px}
+.banner h1{font-family:Unbounded,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(22px,5vw,40px);line-height:1.15}
+.banner p{font-weight:700;margin-top:6px}
+nav{margin-bottom:8px}nav a{color:var(--white);font-weight:800;margin-right:18px}
+h2{font-family:Unbounded,sans-serif;text-transform:uppercase;font-size:18px;margin:34px 0 14px}
+h2::before{content:"";display:inline-block;width:10px;height:18px;background:var(--red);margin-right:10px;vertical-align:-2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.swatch{padding:16px;min-height:110px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:800}
+.card{background:var(--graphite);border-left:5px solid var(--red);padding:14px 16px;margin-bottom:12px}
+ul{padding-left:20px}li{margin:6px 0}
+.big{font-family:Unbounded,sans-serif;font-weight:800;text-transform:uppercase;font-size:28px}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Дашборд</a><a href="brandbook.html">Брендбук</a></nav>
+<div class="banner"><h1>Брендбук</h1><p>Legion.RockClub — правила визуального стиля</p></div>
+
+<h2>Цвета</h2>
+<div class="grid">
+<div class="swatch" style="background:#E30613">Legion Red<br>#E30613</div>
+<div class="swatch" style="background:#0A0A0B;border:1px solid #232326">Stage Black<br>#0A0A0B</div>
+<div class="swatch" style="background:#FFFFFF;color:#0A0A0B">Spotlight White<br>#FFFFFF</div>
+<div class="swatch" style="background:#232326">Graphite<br>#232326</div>
+</div>
+<div class="card">Пропорция кадра: чёрный 60% / красный 25% / белый 15%. Один красный акцент в кадре, два красных баннера не ставят. Плашка всегда красная, точка в логотипе Legion.RockClub всегда красная.</div>
+
+<h2>Шрифты</h2>
+<div class="card"><div class="big">Заголовки — Unbounded ExtraBold</div><p>Капсом, межстрочный 1.1–1.2, без курсива. Заголовок 2–5 слов, кликбейтно, но по-доброму: крючок плюс вторая строка с обещанием ответа.</p></div>
+<div class="card"><strong>Подписи — Manrope Bold.</strong> Обычный регистр, межстрочный 1.5–1.6. Оба шрифта с кириллицей.</div>
+<div class="card">Размеры при 1080×1920: обложка Reel 72–96 px, баннер в видео 54–72 px, нижняя плашка 40–48 px, подпись/адрес 32–36 px Manrope.</div>
+
+<h2>Шаблоны</h2>
+<div class="card"><strong>1. Красный баннер</strong> — обложки, открытие видео, заголовки слайдов. Наклон −1,4°, белая тень-офсет, заголовок капсом и короткая вторая строка, верхняя треть кадра, баннер в первые 3 секунды.</div>
+<div class="card"><strong>2. Нижняя плашка</strong> — названия песен, имена, подписи. Чёрная подложка 88% и красная полоса слева, минимум 2,5 секунды.</div>
+<div class="card"><strong>3. Счётчик слоёв</strong> — обучающие Reels «по слоям»: крупная красная цифра, активный слой подсвечен, пройденные отмечены «готово».</div>
+<div class="card"><strong>4. Финальный баннер</strong> — последние 2–3 секунды: призыв, логотип, адрес и телефон на тёмной подложке по центру. Адрес и телефон также на последнем слайде карусели.</div>
+<div class="card">Отдельного шаблона Stories нет — те же четыре в 1080×1920. Reels и Stories 1080×1920, отступы сверху от 250 px, снизу 340 px, по бокам 60 px. Карусели 1080×1350.</div>
+
+<h2>Нельзя</h2>
+<div class="card"><ul>
+<li>Текст за краями плашки</li>
+<li>Градиенты, неон, свечения, 3D-буквы</li>
+<li>Мелкий серый текст поверх видео без подложки</li>
+<li>Чужие цвета: фиолетовый, синий, золото</li>
+<li>Эмодзи внутри баннера</li>
+<li>«Вход свободный» в описаниях профилей</li>
+</ul></div>
+</body>
+</html>
