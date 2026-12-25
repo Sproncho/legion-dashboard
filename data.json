@@ -35,7 +35,7 @@
    "caption": "Образовательный Reel по контент-плану «Легиона».",
    "platform": "Reel",
    "scheduledAt": "2026-12-28T20:00",
-   "status": "planned",
+   "status": "in_progress",
    "title": "Почему вокалист снимает один наушник на сцене"
   },
   {
@@ -51,6 +51,14 @@
    "scheduledAt": "2026-12-31T18:00",
    "status": "planned",
    "title": "Новогоднее поздравление с фото клуба"
+  },
+  {
+   "title": "Рок 90-х (монтаж v5)",
+   "platform": "Instagram и Facebook",
+   "scheduledAt": "2026-12-24T20:00",
+   "status": "published",
+   "caption": "Опубликовано 24 декабря в 20:00.",
+   "link": "https://www.instagram.com/reel/DhU_AO5OtQf/"
   }
  ],
  "stats": [
@@ -101,5 +109,5 @@
    "value": 224
   }
  ],
- "updatedAt": "2026-12-24"
+ "updatedAt": "2026-12-25"
 }
