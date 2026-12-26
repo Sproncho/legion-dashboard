@@ -13,15 +13,21 @@
   {
    "description": "Legion Red #E30613, Stage Black #0A0A0B, Spotlight White, Graphite. Заголовки Unbounded ExtraBold капсом, подписи Manrope Bold. Пропорция кадра чёрный 60% / красный 25% / белый 15%, один красный акцент, без градиентов, неона и эмодзи внутри баннера.",
    "status": "new",
-   "title": "Правила бренда Legion.RockClub"
+   "title": "Правила бренда Legion.RockClub (брендбук Леонида)"
+  },
+  {
+   "description": "25 декабря Леонид вступил в 8 Facebook-групп для распространения постов «Легиона»: Ашкелон по-русски; АШКЕЛОН - ГОРОЖАНЕ; מוזיקאים ומוזיקאיות; JEWISH MUSIC ARTISTS and fans; Jewish Musicians And Singers; ActiveCultures; Хайфа HaifaRu; Реховот по-русски. Плюс заявка в закрытую группу ждёт одобрения админа. Каждый новый одобренный пост репостить туда один раз: в русскоязычные группы по-русски, в ивритские музыкальные на иврите/английском.",
+   "status": "new",
+   "title": "Распространение постов: Facebook-группы Леонида"
   }
  ],
  "posts": [
   {
-   "caption": "Одобрено Леонидом для 25 декабря 20:00. Черновик и обложка Mori по брендбуку.",
+   "caption": "Опубликовано 25 декабря в 20:00 в Instagram и Facebook, репост в «Ашкелон доска объявлений».",
+   "link": "https://www.instagram.com/p/DhYQgjsjsgg/",
    "platform": "Instagram и Facebook",
    "scheduledAt": "2026-12-25T20:00",
-   "status": "ready",
+   "status": "published",
    "title": "Что такое Легион"
   },
   {
@@ -39,8 +45,8 @@
    "title": "Почему вокалист снимает один наушник на сцене"
   },
   {
-   "caption": "Пять рок-каверов новогодних песен, проверенных по отдельности: Twisted Sister, Lemmy/Gibbons/Grohl, Joan Jett, Alice Cooper и Trans-Siberian Orchestra, плюс вопрос подписчикам про шестой трек.",
-   "platform": "Instagram / Facebook",
+   "caption": "Черновик до 30 декабря, состав одобрен Леонидом. Пять рок-каверов новогодних песен, проверенных по отдельности: Twisted Sister, Lemmy/Gibbons/Grohl, Joan Jett, Alice Cooper и Trans-Siberian Orchestra, плюс вопрос подписчикам про шестой трек.",
+   "platform": "Площадка не указана",
    "scheduledAt": "2026-12-30T20:00",
    "status": "in_progress",
    "title": "Рок-плейлист к Новому году"
@@ -109,5 +115,5 @@
    "value": 224
   }
  ],
- "updatedAt": "2026-12-25"
+ "updatedAt": "2026-12-26"
 }
